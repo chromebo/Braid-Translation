@@ -1,8 +1,13 @@
 Braid Rus/
 external/*
+!external/.gitkeep
 output/*
+!output/.gitkeep
 !output/patch
 output/patch/*
+!output/patch/.gitkeep
 additional_tools/splitted_original/*
+!additional_tools/splitted_original/.gitkeep
 additional_tools/splitted_translated/*
+!additional_tools/splitted_translated/.gitkeep
 __pycache__
