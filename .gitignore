@@ -1,0 +1,8 @@
+Braid Rus/
+external/*
+output/*
+!output/patch
+output/patch/*
+additional_tools/splitted_original/*
+additional_tools/splitted_translated/*
+__pycache__
