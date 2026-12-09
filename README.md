@@ -3,6 +3,7 @@
 [RU](README_RU.md) | [<b>EN</b>](README.md)
 
 <b>README доступно на русском, [нажмите здесь для перехода](README_RU.md)</b>
+
 A collection of tools that makes it easier to translate Braid: Anniversary Edition.
 To prevent copyright issues - you have to use your own licensed copy of game. And download some external tools. See `Requirements` section.
 
@@ -38,7 +39,7 @@ To prevent copyright issues - you have to use your own licensed copy of game. An
 
 To generate translation patch:
 
-- Execute `python patcher.py --locale [ your-locale ]`
+- Execute `python patcher.py [ your-locale ]`
 - Wait some time (it takes 6-7 minutes on my system). It needs to generate small sized patch
 - Check folder `output/patch`.
 - If all is okay, there will 4 files.
