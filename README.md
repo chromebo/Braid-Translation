@@ -70,12 +70,10 @@ Some backups will produced after unpacking game data archive. But usually these 
 
 To smooth work with AI to translate large amount of text i've write some tool scripts to split deserialized data to acceptable format to AI, and merge it back. Because AI can make mistakes on a long distance, i've tried to translate whole `deserialized_subtitles.json` file and AI corrupt this file everytime. File partitioning help with this. Check `additional_tools` folder for this.
 
-```
-  - extractor.py [ deserialized_subtitles.json ] -- compact text data
-  - splitter.py [ extractor.py output file ] -- split text into many files, places output in `additional_tools/splitted_original` folder
-  - merger.py -- merge all files into one extractor.py output file type
-  - to_deserialized_format.py [ extractor.py output file ] [ original_deserialized_subtitles.json ] -- format extractor.py output file according deserealized_subtitles file type
-```
+- `extractor.py [ deserialized_subtitles.json ]` -- compact text data
+- `splitter.py [ extractor.py output file ]` -- split text into many files, places output in `additional_tools/splitted_original` folder
+- `merger.py`-- merge all files into one extractor.py output file type
+- `to_deserialized_format.py [ extractor.py output file ] [ original_deserialized_subtitles.json ]` -- format extractor.py output file according deserealized_subtitles file type
 
 ## Additional notes
 

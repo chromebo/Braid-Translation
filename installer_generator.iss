@@ -18,6 +18,7 @@ OutputBaseFilename="Braid_AE_{#UsedLocale}_patch_Setup"
 Compression=lzma2
 SolidCompression=yes
 WizardStyle=modern
+LicenseFile=third_party_license.txt
 
 [Languages]
 Name: "russian"; MessagesFile: "compiler:Languages\Russian.isl"
